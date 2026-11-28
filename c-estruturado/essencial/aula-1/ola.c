@@ -8,4 +8,4 @@ int main(void) {
     return 0;
 }
 
-// Desenvolvido pelo professor Jean Palmeira — Publicado em: 28/11/2026
+// Aula 1 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 28/11/2026
