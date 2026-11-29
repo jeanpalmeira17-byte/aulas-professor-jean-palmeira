@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exercício: adapte o XML da tarde para uma mensagem noturna para Bia. -->
+<!-- Solução: atualize o atributo periodo e os textos de nome e mensagem. -->
+<saudacao periodo="noite">
+    <nome>Bia</nome>
+    <mensagem>Boa noite, Bia!</mensagem>
+</saudacao>
+
+<!-- Aula 1 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 29/11/2026 -->

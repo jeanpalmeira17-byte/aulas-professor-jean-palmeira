@@ -1,0 +1,8 @@
+/* Exercício: alinhe a saudação ao centro e aumente o tamanho do título. */
+h1 {
+    /* Solução: text-align ajusta o alinhamento e font-size ajusta o tamanho. */
+    text-align: center;
+    font-size: 2rem;
+}
+
+/* Aula 1 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 29/11/2026 */
