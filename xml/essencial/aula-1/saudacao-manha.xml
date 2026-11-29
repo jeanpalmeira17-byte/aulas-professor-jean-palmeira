@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Os elementos nome e mensagem ficam dentro do elemento principal. -->
+<saudacao>
+    <nome>Ana</nome>
+    <mensagem>Olá, Ana!</mensagem>
+</saudacao>
+
+<!-- Aula 1 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 29/11/2026 -->
