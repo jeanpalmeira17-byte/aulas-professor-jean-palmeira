@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Nome e cidade têm elementos próprios sob a mesma raiz. -->
+<saudacao>
+    <nome>Ana</nome>
+    <cidade>Recife</cidade>
+</saudacao>
+
+<!-- Aula 2 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 30/11/2026 -->

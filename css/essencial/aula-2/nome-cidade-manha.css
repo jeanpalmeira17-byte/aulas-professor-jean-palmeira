@@ -1,0 +1,7 @@
+/* Aplique a classe cidade ao elemento que contém o nome da cidade.
+   O ponto no início do seletor identifica uma classe. */
+.cidade {
+    color: #174a78;
+}
+
+/* Aula 2 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 30/11/2026 */
