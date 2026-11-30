@@ -1,0 +1,7 @@
+/* Aplique a classe cidade ao elemento que contém o nome da cidade.
+   font-weight destaca o texto em negrito sem mudar o HTML. */
+.cidade {
+    font-weight: bold;
+}
+
+/* Aula 2 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 30/11/2026 */

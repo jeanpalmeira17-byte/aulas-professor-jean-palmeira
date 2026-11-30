@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- O atributo periodo identifica a versão desta saudação. -->
+<saudacao periodo="tarde">
+    <nome>Lia</nome>
+    <cidade>Belém</cidade>
+</saudacao>
+
+<!-- Aula 2 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 30/11/2026 -->
