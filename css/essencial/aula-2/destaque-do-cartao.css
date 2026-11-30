@@ -1,0 +1,11 @@
+/* Exercício: diferencie o nome da cidade em um cartão.
+   Solução: aplique as classes nome e cidade aos textos correspondentes. */
+.nome {
+    font-weight: bold;
+}
+
+.cidade {
+    color: #174a78;
+}
+
+/* Aula 2 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 30/11/2026 */

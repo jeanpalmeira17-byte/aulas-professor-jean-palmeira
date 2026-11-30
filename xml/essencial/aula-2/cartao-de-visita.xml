@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exercício: represente as informações de um cartão em XML. -->
+<!-- Solução: use cartao como raiz e um elemento para cada informação. -->
+<cartao>
+    <nome>Rui</nome>
+    <cidade>Manaus</cidade>
+</cartao>
+
+<!-- Aula 2 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 30/11/2026 -->
