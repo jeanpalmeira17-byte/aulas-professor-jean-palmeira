@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A tag quantidade envolve o texto 3. O XML sem esquema não impõe o tipo inteiro. -->
+<estante>
+    <quantidade>3</quantidade>
+</estante>
+
+<!-- Aula 3 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 01/12/2026 -->

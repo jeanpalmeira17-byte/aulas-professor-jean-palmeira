@@ -1,0 +1,7 @@
+/* Use a classe quantidade no texto que mostra a contagem de livros.
+   font-size define o tamanho da fonte. 2rem equivale ao dobro do tamanho da fonte da raiz. */
+.quantidade {
+    font-size: 2rem;
+}
+
+/* Aula 3 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 01/12/2026 */
