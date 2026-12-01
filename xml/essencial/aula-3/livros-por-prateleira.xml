@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Cada elemento guarda uma contagem. O total foi preenchido à mão. -->
+<estante>
+    <superior>3</superior>
+    <inferior>2</inferior>
+    <total>5</total>
+</estante>
+
+<!-- Aula 3 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 01/12/2026 -->

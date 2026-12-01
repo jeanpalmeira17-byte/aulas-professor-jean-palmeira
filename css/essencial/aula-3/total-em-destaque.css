@@ -1,0 +1,8 @@
+/* No HTML, aplique a classe total ao elemento que exibe a soma.
+   O negrito e a cor destacam esse elemento dos demais. */
+.total {
+    font-weight: bold;
+    color: #174a78;
+}
+
+/* Aula 3 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 01/12/2026 */
