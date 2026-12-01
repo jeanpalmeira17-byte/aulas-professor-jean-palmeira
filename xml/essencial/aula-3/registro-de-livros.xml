@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exercício: registre 5 livros da estante, 2 recebidos e o total. -->
+<!-- Solução: crie três elementos e escreva 7 no elemento total. -->
+<registro>
+    <naEstante>5</naEstante>
+    <recebidos>2</recebidos>
+    <total>7</total>
+</registro>
+
+<!-- Aula 3 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 01/12/2026 -->

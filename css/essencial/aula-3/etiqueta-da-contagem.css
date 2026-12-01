@@ -1,0 +1,9 @@
+/* Exercício: destaque visualmente o total de livros em um inventário.
+   Solução: use a classe etiqueta-total no elemento que contém o total. */
+.etiqueta-total {
+    padding: 0.5rem;
+    background-color: #e8f1fa;
+    color: #174a78;
+}
+
+/* Aula 3 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 01/12/2026 */
