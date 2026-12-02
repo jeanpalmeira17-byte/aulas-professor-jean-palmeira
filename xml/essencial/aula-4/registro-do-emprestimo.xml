@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- O XML representa as três quantidades. Preencha restantes com o saldo já calculado. -->
+<emprestimo>
+    <quantidadeInicial>8</quantidadeInicial>
+    <emprestados>3</emprestados>
+    <restantes>5</restantes>
+</emprestimo>
+
+<!-- Aula 4 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 02/12/2026 -->

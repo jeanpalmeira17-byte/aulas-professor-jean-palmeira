@@ -1,0 +1,8 @@
+/* Aplique a classe saldo ao elemento que mostra a quantidade restante.
+   border-left adiciona uma borda à esquerda e padding-left afasta o texto da borda. */
+.saldo {
+    border-left: 0.25rem solid #174a78;
+    padding-left: 0.5rem;
+}
+
+/* Aula 4 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 02/12/2026 */
