@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Cada elemento guarda um valor; o resultado foi calculado antes. -->
+<registro>
+    <primeiro>10</primeiro>
+    <segundo>4</segundo>
+    <resultado>6</resultado>
+</registro>
+
+<!-- Aula 4 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 03/12/2026 -->
