@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Cada elemento guarda um valor; o resultado foi calculado antes. -->
+<registro>
+    <primeiro>5</primeiro>
+    <segundo>6</segundo>
+    <resultado>30</resultado>
+</registro>
+
+<!-- Aula 5 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 03/12/2026 -->
