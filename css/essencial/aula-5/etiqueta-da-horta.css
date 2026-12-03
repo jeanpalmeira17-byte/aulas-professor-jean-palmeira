@@ -1,0 +1,8 @@
+/* Exercício: destaque o total de 24 mudas na placa.
+   Solução: aplique a classe total-de-mudas ao texto do total. */
+.total-de-mudas {
+    color: #205b35;
+    font-weight: bold;
+}
+
+/* Aula 5 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 03/12/2026 */

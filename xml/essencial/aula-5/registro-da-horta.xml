@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exercício: registre as duas quantidades e o total de mudas. -->
+<!-- Solução: use um elemento para cada valor e escreva 24 no total. -->
+<horta>
+    <bandejas>4</bandejas>
+    <mudasPorBandeja>6</mudasPorBandeja>
+    <total>24</total>
+</horta>
+
+<!-- Aula 5 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 03/12/2026 -->
