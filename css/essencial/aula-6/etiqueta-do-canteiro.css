@@ -1,0 +1,9 @@
+/* Exercício: destaque a quantidade de 3 mudas por canteiro.
+   Solução: aplique a classe mudas-por-canteiro ao texto do resultado. */
+.mudas-por-canteiro {
+    background-color: #e4f3e7;
+    color: #205b35;
+    font-weight: bold;
+}
+
+/* Aula 6 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 04/12/2026 */

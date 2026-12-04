@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exercício: represente os dados da partilha. Solução: use um elemento para cada quantidade, incluindo o resultado calculado. -->
+<plantio>
+    <mudas>24</mudas>
+    <canteiros>8</canteiros>
+    <porCanteiro>3</porCanteiro>
+</plantio>
+
+<!-- Aula 6 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 04/12/2026 -->
