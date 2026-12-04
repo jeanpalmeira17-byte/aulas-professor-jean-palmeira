@@ -1,0 +1,9 @@
+/* Aplique a classe selo ao texto que informa a quantidade de saquinhos.
+   A borda arredondada e o fundo verde destacam o resultado. */
+.selo {
+    background-color: #e4f3e7;
+    border-radius: 0.25rem;
+    padding: 0.25rem 0.5rem;
+}
+
+/* Aula 6 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 04/12/2026 */

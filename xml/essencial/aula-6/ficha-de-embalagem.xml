@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Registre o total, o tamanho de cada grupo e a quantidade de saquinhos preenchidos. -->
+<embalagem>
+    <sementes>18</sementes>
+    <porSaquinho>6</porSaquinho>
+    <saquinhos>3</saquinhos>
+</embalagem>
+
+<!-- Aula 6 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 04/12/2026 -->
