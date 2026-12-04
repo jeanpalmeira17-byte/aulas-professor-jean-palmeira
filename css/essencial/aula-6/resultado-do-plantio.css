@@ -1,0 +1,8 @@
+/* Use a classe sementes-por-vaso no texto que mostra o resultado.
+   A cor de fundo destaca o valor e padding cria espaço ao redor do texto. */
+.sementes-por-vaso {
+    background-color: #e4f3e7;
+    padding: 0.25rem;
+}
+
+/* Aula 6 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 04/12/2026 */

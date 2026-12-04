@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Registre a quantidade de sementes, de vasos e o quociente já calculado. -->
+<plantio>
+    <sementes>12</sementes>
+    <vasos>3</vasos>
+    <porVaso>4</porVaso>
+</plantio>
+
+<!-- Aula 6 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 04/12/2026 -->
