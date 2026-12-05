@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- O elemento sobras guarda o resto já calculado para o plantio. -->
+<plantio>
+    <sementes>14</sementes>
+    <porVaso>4</porVaso>
+    <sobras>2</sobras>
+</plantio>
+
+<!-- Aula 7 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 05/12/2026 -->

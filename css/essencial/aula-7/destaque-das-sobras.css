@@ -1,0 +1,8 @@
+/* Aplique a classe sobras ao elemento que contém a quantidade restante.
+   A borda destaca o valor e padding afasta o texto da borda. */
+.sobras {
+    border: 1px solid #205b35;
+    padding: 0.25rem 0.5rem;
+}
+
+/* Aula 7 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 05/12/2026 */
