@@ -1,0 +1,10 @@
+/* Aplique as classes aos dois resultados. A borda tracejada distingue as avulsas da contagem de lotes. */
+.lotes-completos {
+    border: 1px solid #205b35;
+}
+
+.etiquetas-avulsas {
+    border: 1px dashed #205b35;
+}
+
+/* Aula 7 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 05/12/2026 */

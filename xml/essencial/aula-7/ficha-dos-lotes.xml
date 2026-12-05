@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Registre o quociente e o resto em elementos distintos. Os valores já foram calculados. -->
+<etiquetas>
+    <total>23</total>
+    <porLote>5</porLote>
+    <completos>4</completos>
+    <avulsas>3</avulsas>
+</etiquetas>
+
+<!-- Aula 7 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 05/12/2026 -->
