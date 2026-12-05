@@ -1,0 +1,8 @@
+/* Exercício: destaque o texto que informa a sobra.
+   Solução: aplique a classe cartoes-avulsos ao resultado e use uma borda tracejada. */
+.cartoes-avulsos {
+    border: 1px dashed #174a78;
+    padding: 0.25rem 0.5rem;
+}
+
+/* Aula 7 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 05/12/2026 */

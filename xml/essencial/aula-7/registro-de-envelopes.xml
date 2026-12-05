@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exercício: registre os dados e a sobra. Solução: escreva o resto no elemento avulsos. -->
+<registro>
+    <cartoes>29</cartoes>
+    <porEnvelope>6</porEnvelope>
+    <avulsos>5</avulsos>
+</registro>
+
+<!-- Aula 7 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 05/12/2026 -->
