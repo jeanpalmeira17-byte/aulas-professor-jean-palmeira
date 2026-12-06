@@ -1,0 +1,9 @@
+/* Aplique a classe estoque-suficiente ao texto com o resultado já conhecido.
+   O fundo dá destaque visual. Mantenha o rótulo por escrito. */
+.estoque-suficiente {
+    background-color: #e4f3e7;
+    color: #205b35;
+    padding: 0.25rem 0.5rem;
+}
+
+/* Aula 8 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 06/12/2026 */

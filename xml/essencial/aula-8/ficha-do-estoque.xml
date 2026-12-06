@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Registre o resultado já calculado como texto dentro de suficiente. -->
+<estoque>
+    <disponiveis>8</disponiveis>
+    <minimo>6</minimo>
+    <suficiente>true</suficiente>
+</estoque>
+
+<!-- Aula 8 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 06/12/2026 -->
