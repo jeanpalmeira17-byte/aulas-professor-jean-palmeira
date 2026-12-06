@@ -1,0 +1,8 @@
+/* Use esta classe no rótulo que indica que o mínimo foi atingido exatamente.
+   A borda à esquerda dá destaque e o padding cria espaço entre a borda e o texto. */
+.minimo-exato {
+    border-left: 0.25rem solid #795600;
+    padding-left: 0.5rem;
+}
+
+/* Aula 8 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 06/12/2026 */

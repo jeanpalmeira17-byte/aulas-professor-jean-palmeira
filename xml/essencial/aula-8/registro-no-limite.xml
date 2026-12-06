@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Registre true como texto: 6 cadernos atingem o mínimo de 6. -->
+<estoque>
+    <disponiveis>6</disponiveis>
+    <minimo>6</minimo>
+    <suficiente>true</suficiente>
+</estoque>
+
+<!-- Aula 8 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 06/12/2026 -->
