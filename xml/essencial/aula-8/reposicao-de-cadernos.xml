@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- O elemento atingiuMeta guarda o resultado da comparação já feita. -->
+<registro>
+    <quantidade>5</quantidade>
+    <meta>6</meta>
+    <atingiuMeta>false</atingiuMeta>
+</registro>
+
+<!-- Aula 8 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 08/12/2026 -->
