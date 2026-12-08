@@ -1,0 +1,7 @@
+/* Aplique esta classe ao rótulo “Meta atingida” para destacá-lo. */
+.meta-atingida {
+    color: #205b35;
+    padding: 0.25rem 0.5rem;
+}
+
+/* Aula 10 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 08/12/2026 */
