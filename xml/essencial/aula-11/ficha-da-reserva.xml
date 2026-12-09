@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Guarde os dois requisitos e o resultado já calculado em elementos separados. -->
+<reserva>
+    <salaLivre>true</salaLivre>
+    <horarioConfirmado>true</horarioConfirmado>
+    <pronta>true</pronta>
+</reserva>
+
+<!-- Aula 11 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 09/12/2026 -->

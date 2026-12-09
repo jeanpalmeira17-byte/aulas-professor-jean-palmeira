@@ -1,0 +1,9 @@
+/* Aplique esta classe a um rótulo cuja confirmação já foi calculada.
+   A borda e o negrito destacam o resultado no painel. */
+.reserva-pronta {
+    border: 1px solid #205b35;
+    color: #205b35;
+    font-weight: bold;
+}
+
+/* Aula 11 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 09/12/2026 */
