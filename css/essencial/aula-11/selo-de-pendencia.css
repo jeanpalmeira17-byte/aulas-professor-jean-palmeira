@@ -1,0 +1,9 @@
+/* Aplique a classe pendente ao rótulo do requisito que falta.
+   O contraste e o negrito ajudam a localizar o aviso. */
+.pendente {
+    background-color: #fff1d6;
+    color: #664400;
+    font-weight: bold;
+}
+
+/* Aula 11 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 09/12/2026 */

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A ficha guarda as duas condições e o resultado já verificado. -->
+<projetor>
+    <disponivel>true</disponivel>
+    <caboConectado>false</caboConectado>
+    <pronto>false</pronto>
+</projetor>
+
+<!-- Aula 11 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 09/12/2026 -->
