@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exercício: guarde os dois requisitos e a conclusão. Solução: registre false no elemento pronta. -->
+<caixa>
+    <lacrada>false</lacrada>
+    <etiquetada>true</etiquetada>
+    <pronta>false</pronta>
+</caixa>
+
+<!-- Aula 11 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 09/12/2026 -->

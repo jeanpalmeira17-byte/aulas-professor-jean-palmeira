@@ -1,0 +1,9 @@
+/* Exercício: destaque o rótulo que identifica o lacre pendente.
+   Solução: aplique a classe lacre-pendente ao rótulo e use uma borda. */
+.lacre-pendente {
+    border-left: 0.25rem solid #795600;
+    padding-left: 0.5rem;
+    font-weight: bold;
+}
+
+/* Aula 11 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 09/12/2026 */
