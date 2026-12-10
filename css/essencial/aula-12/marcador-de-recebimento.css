@@ -1,0 +1,9 @@
+/* Aplique a classe opcao-disponivel aos dois rótulos disponíveis.
+   A mesma classe pode destacar mais de um elemento. */
+.opcao-disponivel {
+    background-color: #e4f3e7;
+    color: #205b35;
+    padding: 0.25rem 0.5rem;
+}
+
+/* Aula 12 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 10/12/2026 */

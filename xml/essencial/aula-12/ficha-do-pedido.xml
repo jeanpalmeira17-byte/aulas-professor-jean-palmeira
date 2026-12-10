@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Guarde as duas opções e a conclusão já calculada. -->
+<pedido>
+    <retirada>true</retirada>
+    <entrega>true</entrega>
+    <temOpcao>true</temOpcao>
+</pedido>
+
+<!-- Aula 12 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 10/12/2026 -->
