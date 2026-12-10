@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exercício: registre as duas opções. Solução: escreva false também no elemento podeConsultar. -->
+<acervo>
+    <livroDisponivel>false</livroDisponivel>
+    <apostilaDisponivel>false</apostilaDisponivel>
+    <podeConsultar>false</podeConsultar>
+</acervo>
+
+<!-- Aula 12 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 10/12/2026 -->
