@@ -1,0 +1,10 @@
+/* Use a classe sala-livre no rótulo que já indica a disponibilidade.
+   O fundo destaca o rótulo sem depender apenas da cor da fonte. */
+.sala-livre {
+    background-color: #e4f3e7;
+    color: #205b35;
+    font-weight: bold;
+    padding: 0.25rem 0.5rem;
+}
+
+/* Aula 13 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 11/12/2026 */

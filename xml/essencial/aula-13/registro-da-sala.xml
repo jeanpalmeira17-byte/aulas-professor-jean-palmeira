@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- O segundo elemento registra a condição inversa já verificada. -->
+<sala>
+    <ocupada>false</ocupada>
+    <livre>true</livre>
+</sala>
+
+<!-- Aula 13 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 11/12/2026 -->
