@@ -1,0 +1,8 @@
+/* Aplique a classe mesa-reservada ao rótulo de uma mesa indisponível.
+   A borda e o espaçamento tornam o aviso mais visível. */
+.mesa-reservada {
+    border-left: 0.25rem solid #795600;
+    padding-left: 0.5rem;
+}
+
+/* Aula 13 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 11/12/2026 */

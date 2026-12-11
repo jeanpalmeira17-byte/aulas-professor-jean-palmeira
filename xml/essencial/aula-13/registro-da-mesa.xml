@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Registre em elementos separados o estado da reserva e seu inverso. -->
+<mesa>
+    <reservada>true</reservada>
+    <disponivel>false</disponivel>
+</mesa>
+
+<!-- Aula 13 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 11/12/2026 -->
