@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exercício: registre o estado e seu inverso. Solução: escreva true em precisaLigar. -->
+<luminaria>
+    <ligada>false</ligada>
+    <precisaLigar>true</precisaLigar>
+</luminaria>
+
+<!-- Aula 13 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 11/12/2026 -->

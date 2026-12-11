@@ -1,0 +1,8 @@
+/* Exercício: destaque o aviso com uma borda.
+   Solução: aplique a classe aviso-luminaria ao texto do aviso. */
+.aviso-luminaria {
+    border-left: 0.25rem solid #795600;
+    padding-left: 0.5rem;
+}
+
+/* Aula 13 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 11/12/2026 */
