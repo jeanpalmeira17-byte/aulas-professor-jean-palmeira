@@ -87,3 +87,7 @@
 - [saudacao-manha.xml](xml/essencial/aula-1/saudacao-manha.xml)
 - [saudacao-noite.xml](xml/essencial/aula-1/saudacao-noite.xml)
 - [saudacao-tarde.xml](xml/essencial/aula-1/saudacao-tarde.xml)
+
+## Ruby
+
+- [saudacao_com_nome.rb](ruby/essencial/aula-1/saudacao_com_nome.rb)
