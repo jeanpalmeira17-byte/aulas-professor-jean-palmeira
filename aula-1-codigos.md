@@ -45,6 +45,9 @@
 ## Java funcional
 
 - [SaudacaoComFuncao.java](java-funcional/essencial/aula-1/SaudacaoComFuncao.java)
+- [TituloEmMaiusculas.java](java-funcional/essencial/aula-1/TituloEmMaiusculas.java)
+- [DobroDeFichas.java](java-funcional/essencial/aula-1/DobroDeFichas.java)
+- [DesafioDoBilhete.java](java-funcional/essencial/aula-1/DesafioDoBilhete.java)
 
 ## JavaScript
 
@@ -91,3 +94,6 @@
 ## Ruby
 
 - [saudacao_com_nome.rb](ruby/essencial/aula-1/saudacao_com_nome.rb)
+- [titulo_do_livro.rb](ruby/essencial/aula-1/titulo_do_livro.rb)
+- [cidade_no_cartao.rb](ruby/essencial/aula-1/cidade_no_cartao.rb)
+- [desafio_do_bilhete.rb](ruby/essencial/aula-1/desafio_do_bilhete.rb)
