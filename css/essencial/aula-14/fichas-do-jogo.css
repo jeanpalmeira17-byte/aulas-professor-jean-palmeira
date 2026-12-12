@@ -1,0 +1,7 @@
+/* Aplique esta classe ao rótulo “Quantidades iguais” após conferir a contagem. */
+.contagem-confere {
+    font-weight: bold;
+    color: #205b35;
+}
+
+/* Aula 14 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 12/12/2026 */
