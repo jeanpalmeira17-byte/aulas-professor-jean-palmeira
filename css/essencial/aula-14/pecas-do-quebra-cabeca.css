@@ -1,0 +1,8 @@
+/* Aplique esta classe ao rótulo “Quantidades diferentes” após conferir a contagem. */
+.contagem-divergente {
+    border-left: 0.25rem solid currentColor;
+    padding-left: 0.5rem;
+    color: #795600;
+}
+
+/* Aula 14 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 12/12/2026 */

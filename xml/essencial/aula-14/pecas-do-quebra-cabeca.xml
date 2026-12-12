@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Registre o resultado já calculado no elemento iguais. -->
+<conferencia>
+    <contadas>7</contadas>
+    <esperadas>8</esperadas>
+    <iguais>false</iguais>
+</conferencia>
+
+<!-- Aula 14 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 12/12/2026 -->
