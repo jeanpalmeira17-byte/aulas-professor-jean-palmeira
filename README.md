@@ -8,6 +8,7 @@ Cada pasta ensina uma tecnologia. O primeiro exercício exibe ou armazena a mens
 |---|---|
 | [java-estruturado](java-estruturado/essencial/aula-1) | Na pasta da aula, execute javac HelloWorld.java e java HelloWorld. |
 | [java-poo](java-poo/essencial/aula-1) | Execute os mesmos comandos na pasta desta trilha e observe a classe Saudacao. |
+| [java-funcional](java-funcional/essencial/aula-1) | Execute `javac -encoding UTF-8 SaudacaoComFuncao.java` e `java SaudacaoComFuncao`. A função recebe um nome e devolve uma saudação. |
 | [c-estruturado](c-estruturado/essencial/aula-1) | Compile com gcc ola.c -o ola. No Windows, execute .\ola.exe. |
 | [python](python/essencial/aula-1) | Execute python ola.py. |
 | [javascript](javascript/essencial/aula-1) | Execute node ola.js. |
