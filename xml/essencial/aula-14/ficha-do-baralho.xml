@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exercício: registre a contagem e o resultado. Solução: escreva true em completo. -->
+<baralho>
+    <contadas>12</contadas>
+    <esperadas>12</esperadas>
+    <completo>true</completo>
+</baralho>
+
+<!-- Aula 14 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 12/12/2026 -->

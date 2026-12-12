@@ -1,0 +1,8 @@
+/* Exercício: destaque o rótulo do baralho completo.
+   Solução: aplique a classe baralho-completo ao rótulo e adicione uma borda. */
+.baralho-completo {
+    border: 1px solid #205b35;
+    padding: 0.25rem 0.5rem;
+}
+
+/* Aula 14 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 12/12/2026 */
