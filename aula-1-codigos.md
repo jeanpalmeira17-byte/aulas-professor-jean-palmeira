@@ -97,3 +97,10 @@
 - [titulo_do_livro.rb](ruby/essencial/aula-1/titulo_do_livro.rb)
 - [cidade_no_cartao.rb](ruby/essencial/aula-1/cidade_no_cartao.rb)
 - [desafio_do_bilhete.rb](ruby/essencial/aula-1/desafio_do_bilhete.rb)
+
+## Assembly
+
+- [ola_assembly.asm](assembly/essencial/aula-1/ola_assembly.asm)
+- [cartao_de_boas_vindas.asm](assembly/essencial/aula-1/cartao_de_boas_vindas.asm)
+- [duas_linhas.asm](assembly/essencial/aula-1/duas_linhas.asm)
+- [desafio_do_bilhete.asm](assembly/essencial/aula-1/desafio_do_bilhete.asm)
