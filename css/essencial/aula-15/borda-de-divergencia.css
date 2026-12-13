@@ -1,0 +1,7 @@
+/* Aplique aviso-contagem ao rótulo que já informa a divergência. */
+.aviso-contagem {
+    border-left: 0.25rem solid #795600;
+    padding-left: 0.5rem;
+}
+
+/* Aula 15 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 13/12/2026 */

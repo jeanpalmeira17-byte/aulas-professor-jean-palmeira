@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Guarde as contagens e a conclusão já verificada em elementos separados. -->
+<conferencia>
+    <contadas>4</contadas>
+    <esperadas>6</esperadas>
+    <diferentes>true</diferentes>
+</conferencia>
+
+<!-- Aula 15 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 13/12/2026 -->
