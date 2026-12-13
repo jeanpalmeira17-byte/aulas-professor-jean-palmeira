@@ -1,0 +1,9 @@
+/* Exercício: destaque o aviso de diferença na contagem.
+   Solução: aplique aviso-crachas ao rótulo e use borda e negrito. */
+.aviso-crachas {
+    border-left: 0.25rem solid #795600;
+    padding-left: 0.5rem;
+    font-weight: bold;
+}
+
+/* Aula 15 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 13/12/2026 */

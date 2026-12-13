@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exercício: represente o resultado. Solução: escreva true em diferentes. -->
+<conferencia>
+    <contados>6</contados>
+    <esperados>7</esperados>
+    <diferentes>true</diferentes>
+</conferencia>
+
+<!-- Aula 15 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 13/12/2026 -->
