@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A ficha registra em diferentes o resultado da comparação feita antes. -->
+<conferencia>
+    <contados>8</contados>
+    <esperados>8</esperados>
+    <diferentes>false</diferentes>
+</conferencia>
+
+<!-- Aula 15 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 13/12/2026 -->
