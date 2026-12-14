@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exercício: guarde os dados e o resultado. Solução: grave false em dentro. -->
+<faixa>
+    <fichas>8</fichas>
+    <minimo>3</minimo>
+    <maximo>7</maximo>
+    <dentro>false</dentro>
+</faixa>
+
+<!-- Aula 16 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 14/12/2026 -->

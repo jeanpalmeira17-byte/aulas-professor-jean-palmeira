@@ -1,0 +1,8 @@
+/* Exercício: destaque o aviso. Solução: aplique esta classe ao rótulo já preenchido. */
+.fora-da-faixa {
+    color: #664400;
+    background-color: #fff1d6;
+    padding: 0.25rem 0.5rem;
+}
+
+/* Aula 16 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 14/12/2026 */
