@@ -1,0 +1,8 @@
+/* Use esta classe no rótulo que identifica o último valor válido. */
+.limite-incluido {
+    border-left: 0.25rem solid #205b35;
+    padding-left: 0.5rem;
+    font-weight: bold;
+}
+
+/* Aula 16 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 14/12/2026 */

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Registre os limites e o resultado já verificado em elementos próprios. -->
+<faixa>
+    <fichas>7</fichas>
+    <minimo>3</minimo>
+    <maximo>7</maximo>
+    <dentro>true</dentro>
+</faixa>
+
+<!-- Aula 16 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 14/12/2026 -->
