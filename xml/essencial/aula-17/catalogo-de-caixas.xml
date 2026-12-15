@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Repita o elemento caixa para registrar cada item do catálogo. -->
+<caixas>
+    <caixa>Pequena</caixa>
+    <caixa>Média</caixa>
+    <caixa>Grande</caixa>
+</caixas>
+<!-- Aula 17 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 15/12/2026 -->
