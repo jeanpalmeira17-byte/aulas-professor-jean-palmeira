@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Repita o elemento caixa para registrar cada caixa, mesmo quando a cor se repete. -->
+<caixas>
+    <caixa>Azul</caixa>
+    <caixa>Verde</caixa>
+    <caixa>Azul</caixa>
+</caixas>
+<!-- Aula 17 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 15/12/2026 -->
