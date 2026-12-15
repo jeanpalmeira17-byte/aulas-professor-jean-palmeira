@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Desafio: acrescente uma caixa rosa. A solução insere mais um elemento caixa dentro do catálogo. -->
+<caixas>
+    <caixa>Azul</caixa>
+    <caixa>Verde</caixa>
+    <caixa>Azul</caixa>
+    <caixa>Rosa</caixa>
+</caixas>
+<!-- Aula 17 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 15/12/2026 -->
