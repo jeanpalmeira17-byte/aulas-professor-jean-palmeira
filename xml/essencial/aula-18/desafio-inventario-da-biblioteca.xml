@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Desafio: registre 4, 1 e 6 cadernos em três caixas identificadas. A solução usa três elementos caixa. -->
+<!-- O atributo id identifica a caixa e o texto guarda a quantidade. -->
+<caixas>
+    <caixa id="A">4</caixa>
+    <caixa id="B">1</caixa>
+    <caixa id="C">6</caixa>
+</caixas>
+<!-- Aula 18 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 16/12/2026 -->
