@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- O atributo id identifica a caixa e o texto guarda a quantidade. -->
+<caixas>
+    <caixa id="A">2</caixa>
+    <caixa id="B">3</caixa>
+    <caixa id="C">4</caixa>
+</caixas>
+<!-- Aula 18 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 16/12/2026 -->

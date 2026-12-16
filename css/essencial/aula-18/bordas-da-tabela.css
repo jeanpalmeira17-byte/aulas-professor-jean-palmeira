@@ -1,0 +1,10 @@
+/* Use a classe inventario na tabela para unir as bordas vizinhas. */
+.inventario {
+    border-collapse: collapse;
+}
+.inventario th,
+.inventario td {
+    border: 1px solid #444;
+    padding: 0.5rem;
+}
+/* Aula 18 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 16/12/2026 */
