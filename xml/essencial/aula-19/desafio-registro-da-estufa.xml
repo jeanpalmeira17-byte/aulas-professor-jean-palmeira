@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- O elemento resumo guarda o valor calculado à parte das amostras. -->
+<!-- Desafio: registre a média de 22 °C em um elemento dentro de resumo. -->
+<registro unidade="Celsius">
+    <amostras><leitura>17</leitura><leitura>21</leitura><leitura>28</leitura></amostras>
+    <resumo><media>22</media></resumo>
+</registro>
+
+<!-- Aula 19 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 17/12/2026 -->
