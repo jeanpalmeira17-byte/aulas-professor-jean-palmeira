@@ -1,0 +1,8 @@
+/* O seletor tfoot aplica o destaque ao resumo da tabela. */
+.leituras tfoot {
+    background-color: #e7f2ff;
+    color: #12304d;
+    font-weight: bold;
+}
+
+/* Aula 19 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 17/12/2026 */

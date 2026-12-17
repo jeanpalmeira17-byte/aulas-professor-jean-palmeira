@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- O elemento resumo guarda o valor calculado à parte das amostras. -->
+<registro unidade="Celsius">
+    <amostras><leitura>18</leitura><leitura>21</leitura><leitura>24</leitura></amostras>
+    <resumo><media>21</media></resumo>
+</registro>
+
+<!-- Aula 19 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 17/12/2026 -->
