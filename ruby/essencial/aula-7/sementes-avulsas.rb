@@ -1,0 +1,6 @@
+# O operador % devolve o resto de uma divisão inteira.
+sementes = 24
+por_vaso = 7
+puts sementes % por_vaso
+
+# Aula 7 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 18/12/2026
