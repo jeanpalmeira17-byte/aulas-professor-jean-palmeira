@@ -1,0 +1,10 @@
+/* Desafio: destaque o grupo de mudas prontas com bordas e texto em negrito. */
+/* Aplique a classe prontas ao grupo de linhas das mudas selecionadas. A borda ajuda a identificar o grupo. */
+.mudas tbody.prontas {
+    background-color: #e3f5e5;
+    color: #24472c;
+    font-weight: bold;
+    border-block: 2px solid #5c9367;
+}
+
+/* Aula 20 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 18/12/2026 */

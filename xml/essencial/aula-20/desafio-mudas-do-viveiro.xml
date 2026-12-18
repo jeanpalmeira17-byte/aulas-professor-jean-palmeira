@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Desafio: classifique 12, 25 e 31 cm com limite inclusivo de 25 cm.
+     A solução utiliza o atributo pronta para marcar as duas mudas selecionadas. -->
+<mudas unidade="cm">
+    <muda pronta="false">12</muda>
+    <muda pronta="true">25</muda>
+    <muda pronta="true">31</muda>
+</mudas>
+
+<!-- Aula 20 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 18/12/2026 -->
