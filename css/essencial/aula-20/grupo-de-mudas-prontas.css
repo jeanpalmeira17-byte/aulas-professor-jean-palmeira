@@ -1,0 +1,7 @@
+/* Aplique a classe prontas ao grupo de linhas das mudas selecionadas. */
+.mudas tbody.prontas {
+    background-color: #e3f5e5;
+    color: #24472c;
+}
+
+/* Aula 20 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 18/12/2026 */

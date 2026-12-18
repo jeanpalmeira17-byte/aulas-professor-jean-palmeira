@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- O atributo pronta registra a classificação de cada muda. -->
+<mudas unidade="cm">
+    <muda pronta="false">15</muda>
+    <muda pronta="true">20</muda>
+    <muda pronta="true">25</muda>
+</mudas>
+
+<!-- Aula 20 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 18/12/2026 -->

@@ -1,0 +1,16 @@
+{
+  "mudas": [
+    {
+      "altura": 15,
+      "pronta": false
+    },
+    {
+      "altura": 20,
+      "pronta": true
+    },
+    {
+      "altura": 25,
+      "pronta": true
+    }
+  ]
+}
