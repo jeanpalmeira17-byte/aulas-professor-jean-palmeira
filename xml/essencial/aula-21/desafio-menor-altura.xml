@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Registre as alturas e o menor valor em elementos distintos. -->
+<!-- Desafio: armazene a menor altura de 13 cm em um elemento próprio. -->
+<viveiro unidade="cm">
+    <alturas><altura>19</altura><altura>13</altura><altura>22</altura></alturas>
+    <menor>13</menor>
+</viveiro>
+
+<!-- Aula 21 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 19/12/2026 -->

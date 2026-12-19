@@ -1,0 +1,12 @@
+/* Desafio: destaque os termos em verde e aumente a distância entre as descrições. */
+/* A classe medidas identifica a lista de descrições. */
+.medidas dt {
+    font-weight: bold;
+    color: #2d633c;
+}
+.medidas dd {
+    margin-left: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* Aula 21 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 19/12/2026 */
