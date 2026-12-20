@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- O atributo codigo identifica cada etiqueta dentro do catálogo. descricao guarda o nome. -->
+<!-- Desafio: adicione a etiqueta 112, com descrição Régua. -->
+<etiquetas>
+    <etiqueta codigo="101" descricao="Caderno"/>
+    <etiqueta codigo="103" descricao="Lápis"/>
+    <etiqueta codigo="109" descricao="Borracha"/>
+    <etiqueta codigo="112" descricao="Régua"/>
+</etiquetas>
+
+<!-- Aula 22 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 20/12/2026 -->
