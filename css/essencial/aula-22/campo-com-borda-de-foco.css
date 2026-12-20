@@ -1,0 +1,8 @@
+/* A classe consulta identifica o campo de busca. :focus-visible destaca o foco pelo teclado e ajusta a borda. */
+.consulta:focus-visible {
+    outline: 3px solid #276c9a;
+    outline-offset: 3px;
+    border-color: #276c9a;
+}
+
+/* Aula 22 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 20/12/2026 */
