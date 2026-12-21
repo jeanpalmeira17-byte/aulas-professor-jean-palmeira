@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- O atributo posicao registra o índice, começando em zero. -->
+<etiquetas>
+    <etiqueta posicao="0" codigo="101"/>
+    <etiqueta posicao="1" codigo="103"/>
+    <etiqueta posicao="2" codigo="109"/>
+</etiquetas>
+
+<!-- Aula 23 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 21/12/2026 -->
