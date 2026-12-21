@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- O atributo posicao registra o índice, começando em zero. Códigos repetidos podem aparecer em posições diferentes. -->
+<!-- Desafio: inclua uma quarta etiqueta de código 112 e posição 3. -->
+<etiquetas>
+    <etiqueta posicao="0" codigo="103"/>
+    <etiqueta posicao="1" codigo="103"/>
+    <etiqueta posicao="2" codigo="109"/>
+    <etiqueta posicao="3" codigo="112"/>
+</etiquetas>
+
+<!-- Aula 23 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 21/12/2026 -->
