@@ -1,0 +1,19 @@
+/* Use a classe limpar no botão de um formulário. */
+.limpar {
+    border: 1px solid #276c9a;
+    background-color: #eaf5ff;
+    color: #12304d;
+    padding: 0.5rem 1rem;
+    border-radius: 0.3rem;
+}
+/* hover modifica a cor quando o ponteiro passa pelo botão. */
+.limpar:hover {
+    background-color: #cfe8fa;
+}
+
+.limpar:focus-visible {
+    outline: 3px solid #276c9a;
+    outline-offset: 3px;
+}
+
+/* Aula 23 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 21/12/2026 */
