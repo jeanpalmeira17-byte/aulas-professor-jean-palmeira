@@ -1,0 +1,11 @@
+/* Use a classe sequencia na lista ordenada. */
+.sequencia {
+    line-height: 1.8;
+    color: #245b40;
+}
+/* O espaçamento separa os itens sem mudar seus valores. */
+.sequencia li {
+    margin-bottom: 6px;
+}
+
+/* Aula 26 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 25/12/2026 */
