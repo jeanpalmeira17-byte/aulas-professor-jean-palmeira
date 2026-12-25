@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Desafio: registre cinco etapas. O atributo numero identifica cada etapa. -->
+<sequencia tema="pares-de-luvas">
+    <etapa numero="1">2</etapa>
+    <etapa numero="2">4</etapa>
+    <etapa numero="3">6</etapa>
+    <etapa numero="4">8</etapa>
+    <etapa numero="5">10</etapa>
+</sequencia>
+
+<!-- Aula 25 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 25/12/2026 -->
