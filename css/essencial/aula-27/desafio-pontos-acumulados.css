@@ -1,0 +1,11 @@
+/* Desafio: aplique o estilo a cinco itens. Use a classe sequencia na lista ordenada. */
+.sequencia {
+    font-weight: bold;
+    color: #245b80;
+}
+/* O espaçamento separa os itens sem mudar seus valores. */
+.sequencia li {
+    margin-bottom: 10px;
+}
+
+/* Aula 27 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 25/12/2026 */
