@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Desafio: registre cinco etapas. O atributo numero identifica cada etapa. -->
+<sequencia tema="contagem-regressiva">
+    <etapa numero="1">5</etapa>
+    <etapa numero="2">4</etapa>
+    <etapa numero="3">3</etapa>
+    <etapa numero="4">2</etapa>
+    <etapa numero="5">1</etapa>
+</sequencia>
+
+<!-- Aula 26 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 25/12/2026 -->
