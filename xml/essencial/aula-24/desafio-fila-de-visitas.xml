@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Desafio: registre cinco etapas. O atributo numero identifica cada etapa. -->
+<sequencia tema="fila-de-visitas">
+    <etapa numero="1">1</etapa>
+    <etapa numero="2">2</etapa>
+    <etapa numero="3">3</etapa>
+    <etapa numero="4">4</etapa>
+    <etapa numero="5">5</etapa>
+</sequencia>
+
+<!-- Aula 24 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 25/12/2026 -->
