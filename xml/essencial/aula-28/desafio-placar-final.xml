@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Cada rodada pertence à equipe que a contém. -->
+<!-- Desafio: registre duas rodadas de 9 e 4 pontos e o total de 13. -->
+<equipe nome="Verde">
+    <rodadas>
+        <rodada>9</rodada>
+        <rodada>4</rodada>
+    </rodadas>
+    <total>13</total>
+</equipe>
+
+<!-- Aula 28 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 26/12/2026 -->
