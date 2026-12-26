@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Cada rodada pertence à equipe que a contém. -->
+<equipe nome="Verde">
+    <rodadas>
+        <rodada>8</rodada>
+        <rodada>6</rodada>
+    </rodadas>
+    <total>14</total>
+</equipe>
+
+<!-- Aula 28 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 26/12/2026 -->
