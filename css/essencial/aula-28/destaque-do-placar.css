@@ -1,0 +1,8 @@
+/* A classe placar destaca o resultado com números de largura uniforme. */
+.placar {
+    font-variant-numeric: tabular-nums;
+    font-size: 2rem;
+    color: #164c79;
+}
+
+/* Aula 28 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 26/12/2026 */
