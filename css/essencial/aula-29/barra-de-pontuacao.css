@@ -1,0 +1,9 @@
+/* Aplique a classe ao elemento progress para ajustar largura e altura. */
+.pontuacao {
+    width: 100%;
+    max-width: 20rem;
+    height: 1.25rem;
+    accent-color: #24643b;
+}
+
+/* Aula 29 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 27/12/2026 */

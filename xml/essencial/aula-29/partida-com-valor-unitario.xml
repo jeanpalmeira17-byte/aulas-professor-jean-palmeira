@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- O atributo guarda o valor unitário e o texto registra os acertos. -->
+<partida>
+    <acertos valor="3">4</acertos>
+    <pontos>12</pontos>
+</partida>
+
+<!-- Aula 29 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 27/12/2026 -->
