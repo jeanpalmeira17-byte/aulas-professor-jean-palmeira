@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- O atributo jogadores informa o tamanho da equipe. -->
+<equipe jogadores="4">
+    <pontos>24</pontos>
+    <porJogador>6</porJogador>
+</equipe>
+
+<!-- Aula 30 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 28/12/2026 -->

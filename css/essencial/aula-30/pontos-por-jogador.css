@@ -1,0 +1,9 @@
+/* Use a classe placar para destacar a pontuação individual. */
+.placar {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #235d36;
+    padding: 1rem;
+}
+
+/* Aula 30 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 28/12/2026 */
