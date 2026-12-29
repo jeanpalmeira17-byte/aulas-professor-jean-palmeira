@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- O atributo tamanho define quantas fichas cabem em cada grupo. -->
+<lote tamanho="4">
+    <fichas>26</fichas>
+    <avulsas>2</avulsas>
+</lote>
+
+<!-- Aula 31 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 29/12/2026 -->

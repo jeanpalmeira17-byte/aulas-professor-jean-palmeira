@@ -1,0 +1,13 @@
+/* O seletor de atributo destaca o painel quando ele está aberto. */
+details[open] {
+    background-color: #eaf5ff;
+    padding: 0.5rem;
+}
+
+/* O cursor indica que o título pode ser acionado. */
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Aula 31 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 29/12/2026 */
