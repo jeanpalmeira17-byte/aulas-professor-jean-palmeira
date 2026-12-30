@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exemplo: registre a capacidade e o resultado em atributos. -->
+<caixa limite="10" cabe="true">
+    <livros>8</livros>
+</caixa>
+
+<!-- Aula 32 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 30/12/2026 -->

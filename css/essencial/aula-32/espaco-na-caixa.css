@@ -1,0 +1,10 @@
+/* Exemplo: aplique esta classe ao texto do estado da caixa. */
+.espaco-na-caixa {
+    color: #235d36;
+    font-weight: bold;
+    /* A borda acompanha a cor do texto. */
+    border-left: 4px solid currentColor;
+    padding-left: 0.75rem;
+}
+
+/* Aula 32 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 30/12/2026 */

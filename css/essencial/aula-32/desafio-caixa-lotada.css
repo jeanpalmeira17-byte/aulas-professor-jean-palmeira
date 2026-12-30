@@ -1,0 +1,10 @@
+/* Desafio: aplique esta classe ao texto do estado da caixa. */
+.desafio-caixa-lotada {
+    color: #99231c;
+    font-weight: bold;
+    /* A borda acompanha a cor do texto. */
+    border-left: 4px solid currentColor;
+    padding-left: 0.75rem;
+}
+
+/* Aula 32 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 30/12/2026 */

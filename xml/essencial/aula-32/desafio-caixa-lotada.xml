@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Desafio: registre a capacidade e o resultado em atributos. -->
+<caixa limite="10" cabe="false">
+    <livros>12</livros>
+</caixa>
+
+<!-- Aula 32 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 30/12/2026 -->
