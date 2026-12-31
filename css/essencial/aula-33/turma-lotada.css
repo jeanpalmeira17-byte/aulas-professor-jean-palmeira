@@ -1,0 +1,9 @@
+/* Variação: aplique o estilo ao botão desabilitado da oficina. */
+button:disabled {
+    background-color: #e5e7eb;
+    color: #364152;
+    /* O cursor sinaliza se o botão pode ser acionado. */
+    cursor: not-allowed;
+}
+
+/* Aula 33 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 31/12/2026 */

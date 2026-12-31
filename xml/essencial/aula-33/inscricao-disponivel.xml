@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exemplo: registre o resultado como atributo e os requisitos como elementos. -->
+<inscricao aceita="true">
+    <idade>14</idade>
+    <vagas>3</vagas>
+</inscricao>
+
+<!-- Aula 33 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 31/12/2026 -->

@@ -1,0 +1,9 @@
+/* Exemplo: aplique o estilo ao botão habilitado da oficina. */
+button:enabled {
+    background-color: #185b39;
+    color: white;
+    /* O cursor sinaliza se o botão pode ser acionado. */
+    cursor: pointer;
+}
+
+/* Aula 33 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 31/12/2026 */
