@@ -1,0 +1,9 @@
+/* Exemplo: selecione o botão de entrada ativo. */
+button:enabled {
+    background-color: #185b39;
+    color: white;
+    /* O cursor sinaliza se o botão pode ser acionado. */
+    cursor: pointer;
+}
+
+/* Aula 34 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 01/01/2027 */

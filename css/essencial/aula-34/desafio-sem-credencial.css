@@ -1,0 +1,9 @@
+/* Desafio: selecione o botão de entrada inativo. */
+button:disabled {
+    background-color: #e5e7eb;
+    color: #364152;
+    /* O cursor sinaliza se o botão pode ser acionado. */
+    cursor: not-allowed;
+}
+
+/* Aula 34 — Desenvolvido pelo professor Jean Palmeira — Publicado em: 01/01/2027 */
